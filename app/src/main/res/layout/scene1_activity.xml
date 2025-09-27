@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0B0C10"
+    android:id="@+id/main"
+    android:padding="16dp">
+
+    <!-- Imagen de fondo -->
+    <!-- Texto sobre la imagen -->
+    <ImageView
+        android:id="@+id/gifView1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="250dp"
+        android:contentDescription="Optimus Prime"
+        android:scaleType="centerCrop"
+        android:src="@drawable/optimus" />
+
+    <TextView
+        android:id="@+id/desc1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Los Autobots, liderados por Optimus Prime, llegan a la Tierra desde el espacio en forma de meteoritos brillantes que caen en diferentes partes del planeta. Su misión es encontrar el AllSpark, una poderosa fuente de energía que podría restaurar su planeta natal, Cybertron, o destruirlo si cae en las manos equivocadas. Mientras se adaptan al entorno adoptando formas de vehículos terrestres, buscan aliados humanos y tratan de mantenerse ocultos."
+        android:textColor="#FFFFFF"
+        android:layout_gravity="top"
+        android:textSize="20sp"
+        android:gravity="center"
+        android:padding="16dp"
+        android:fontFamily="@font/transformers_font"/>
+
+    <!-- Botón al fondo, ancho completo -->
+    <Button
+        android:id="@+id/btnNext1"
+        android:text="Ir a la batalla"
+        android:fontFamily="@font/transformers_font"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:backgroundTint="#D32F2F"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="16dp" />
+</FrameLayout>
