@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#0B0C10"
+    android:padding="16dp">
+
+    <ImageView
+        android:id="@+id/gifView1"
+        android:src="@drawable/optimusvsmegatron"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:contentDescription="Optimus Prime Vs Megatron"
+        android:scaleType="fitCenter" />
+
+    <TextView
+        android:id="@+id/desc1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Optimus Prime y Megatron se enfrentan en una batalla intensa por el control del AllSpark; gracias a la valentía humana y su perseverancia, Optimus derrota a Megatron y protege la Tierra de la destrucción."
+        android:fontFamily="@font/transformers_font"
+        android:textColor="#FFFFFF"
+        android:textSize="25sp"
+        android:gravity="center"
+        android:padding="16dp" />
+
+    <Button
+        android:id="@+id/btnNext2"
+        android:text="REGRESAR ESCENA 1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:backgroundTint="#D32F2F"
+        android:textColor="#FFFFFF"
+        android:fontFamily="@font/transformers_font"
+        android:layout_marginBottom="16dp"/>
+</FrameLayout>
